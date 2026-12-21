@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://anonimodelmundo1-sketch.github.io/sitemap.xml
